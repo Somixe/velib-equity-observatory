@@ -1,0 +1,21 @@
+[project]
+name = "velib-equity-observatory"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb>=2.0.1",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "requests>=2.34.2",
+    "tenacity>=9.2.1",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+    "sqlfluff>=4.5.0",
+]
